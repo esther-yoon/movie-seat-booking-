@@ -1,0 +1,47 @@
+body{background-color: rgb(73, 73, 99);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color:white;}
+
+#movie{margin-top: 100px;}
+
+.row{display: flex;
+
+}
+
+
+#showCase{display:flex;
+justify-content: center;
+margin-top: 40px;}
+
+.list{margin-left: 20px;
+display: flex;
+justify-content:space-between;
+align-items: center;}
+
+
+.container {
+    perspective: 1000px;
+    margin-bottom: 30px;
+  }
+.screen {
+    background-color: #9e9090;
+    height: 200px;
+    width: 100%;
+    margin: 15px 0;
+    transform: rotateX(-45deg);
+    box-shadow: 0 3px 10px rgba(255, 255, 255, 0.7);
+  }
+.seat{width:30px;
+height: 30px;
+background-color:rgb(132, 110, 110);
+border-top-right-radius: 10px;
+border-top-left-radius: 10px;
+margin-right: 10px;
+margin-bottom: 20px;}
+
+.seat.occupied{background-color: white;}
+
+.seat.selected{background-color: aqua;}
